@@ -12,6 +12,14 @@ format:
 filters:
   - custom-callouts
 callout-appearance: simple
+pagetitle: "Calendar-based exploratory time series analysis"
+date: 2025-06-30
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "ISF 2025"
+  event-place: "Beijing, China"
+slides-hub:
+  slug: isf2025
 ---
 
 ## {}
