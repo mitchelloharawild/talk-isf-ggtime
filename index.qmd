@@ -18,7 +18,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "ISF 2025"
   event-place: "Beijing, China"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: isf2025
 ---
 
